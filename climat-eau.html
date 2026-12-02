@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Climat et eau en Tunisie : températures, pluie et nappes par gouvernorat | GeoTunisia</title>
+<title>Climat et eau en Tunisie : températures, pluie, nappes et barrages par gouvernorat | GeoTunisia</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -79,10 +79,10 @@
   .nost{fill:#E6E1D6}
 
 </style>
-<meta name="description" content="Carte interactive du climat de la Tunisie : températures et pluie en 2025, écart à la normale, réchauffement depuis 1950 et pression sur les nappes d&#x27;eau souterraines.">
+<meta name="description" content="Carte interactive du climat de la Tunisie : températures et pluie en 2025, écart à la normale, pluie moyenne de longue période, pluie par habitant, capacité des barrages, réchauffement depuis 1950 et nappes d&#x27;eau souterraines.">
 <link rel="canonical" href="https://geotunisia.tn/climat-eau.html">
-<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Climat et eau en Tunisie : températures, pluie et nappes par gouvernorat"><meta property="og:description" content="Carte interactive du climat de la Tunisie : températures et pluie en 2025, écart à la normale, réchauffement depuis 1950 et pression sur les nappes d&#x27;eau souterraines."><meta property="og:url" content="https://geotunisia.tn/climat-eau.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Climat et eau en Tunisie : températures, pluie et nappes par gouvernorat", "description": "Carte interactive du climat de la Tunisie : températures et pluie en 2025, écart à la normale, réchauffement depuis 1950 et pression sur les nappes d'eau souterraines.", "url": "https://geotunisia.tn/climat-eau.html", "inLanguage": "fr", "isPartOf": {"@type": "WebSite", "name": "GeoTunisia", "url": "https://geotunisia.tn/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://geotunisia.tn/"}, {"@type": "ListItem", "position": 2, "name": "Climat et eau", "item": "https://geotunisia.tn/climat-eau.html"}]}}</script>
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:title" content="Climat et eau en Tunisie : températures, pluie, nappes et barrages par gouvernorat"><meta property="og:description" content="Carte interactive du climat de la Tunisie : températures et pluie en 2025, écart à la normale, pluie moyenne de longue période, pluie par habitant, capacité des barrages, réchauffement depuis 1950 et nappes d&#x27;eau souterraines."><meta property="og:url" content="https://geotunisia.tn/climat-eau.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Climat et eau en Tunisie : températures, pluie, nappes et barrages par gouvernorat", "description": "Carte interactive du climat de la Tunisie : températures et pluie en 2025, écart à la normale, pluie moyenne de longue période, pluie par habitant, capacité des barrages, réchauffement depuis 1950 et nappes d'eau souterraines.", "url": "https://geotunisia.tn/climat-eau.html", "inLanguage": "fr", "isPartOf": {"@type": "WebSite", "name": "GeoTunisia", "url": "https://geotunisia.tn/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://geotunisia.tn/"}, {"@type": "ListItem", "position": 2, "name": "Climat et eau", "item": "https://geotunisia.tn/climat-eau.html"}]}}</script>
 <style>
 :root{color-scheme:dark}
 .tg-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:12px 24px;background:#141516;border-bottom:2px solid #9AD0EC;position:sticky;top:0;z-index:50;font-family:'Barlow','Source Sans 3',system-ui,sans-serif}
@@ -99,7 +99,7 @@
 <header class="tg-top"><a class="tg-brand" href="index.html">GeoTunisia</a><nav aria-label="Cartes"><a href="index.html">Accueil</a><a href="demographie.html">Démographie</a><a href="economie.html">Économie</a><a href="climat-eau.html" aria-current="page">Climat et eau</a><a href="relief-cours-eau-barrages.html">Relief et cours d’eau</a><a href="agriculture-forets-elevage.html">Agriculture et forêts</a></nav></header>
 <div class="wrap">
   <h1>Climat et eau en Tunisie</h1>
-  <p class="sub">Températures, pluie et pression sur les nappes : ce que les relevés de l'Institut national de la météorologie (INM) et de la DGRE permettent de comparer.</p>
+  <p class="sub">Températures, pluie, pression sur les nappes, pluie reçue et capacité des barrages : ce que les relevés de l'Institut national de la météorologie (INM), de la DGRE et de l'ONAGRI permettent de comparer.</p>
   <div class="grid">
     <div class="card mapcard">
       <div class="controls">
@@ -110,11 +110,14 @@
           <button id="m-tx" aria-pressed="false">Maximales 2025</button>
           <button id="m-pr" aria-pressed="false">Pluie 2025 (mm)</button>
           <button id="m-pp" aria-pressed="false">Pluie / normale</button>
+          <button id="m-lt" aria-pressed="false">Pluie moyenne longue période</button>
+          <button id="m-hab" aria-pressed="false">Pluie / habitant</button>
+          <button id="m-cap" aria-pressed="false">Barrages / pluie reçue</button>
         </div>
       </div>
       <div class="datebox" id="datebox"></div>
       <svg id="map" role="img" aria-label="Carte des 24 gouvernorats de Tunisie"></svg>
-      <p class="hint">Survole (ou touche) un gouvernorat. La couleur est celle de la station du chef-lieu ; les autres stations du gouvernorat apparaissent dans l'infobulle. Gris : pas de station propre dans le réseau de 26 stations (données non dispo).</p>
+      <p class="hint" id="maphint">Survole (ou touche) un gouvernorat. La couleur est celle de la station du chef-lieu ; les autres stations du gouvernorat apparaissent dans l'infobulle. Gris : pas de station propre dans le réseau de 26 stations (données non dispo).</p>
     </div>
     <div>
       <div class="card" style="margin-bottom:14px">
@@ -162,6 +165,8 @@
       <li><b>Une seule année par station.</b> Le bulletin 2025 donne chaque station pour 2025 uniquement. Tendance 1950-2025 par gouvernorat : <b>données non dispo</b>. La tendance affichée est celle de la moyenne nationale du réseau.</li>
       <li><b>Des séries qui se révisent.</b> Le rapport 2023 de l'INM donne +1,4 °C pour 2022 et +1,1 °C pour 2023 ; le bulletin 2025 donne +1,5 °C et +1,3 °C. Pour 2024, le bilan annoncé dans la presse en avril 2025 donnait 21,5 °C (+1,6 °C), contre +1,7 °C et une normale de 19,6 °C dans le bulletin 2025. J'utilise uniquement le bulletin 2025, jamais un mélange d'éditions.</li>
       <li><b>Pluie et eau : pas de lien calculé.</b> L'apport des pluies aux nappes par région : <b>données non dispo</b>. La pluie 2025 est une mesure en quelques stations ; les « ressources » de la DGRE sont des estimations, et une partie des nappes profondes (surtout au Sud) est fossile, donc non renouvelable à l'échelle humaine.</li>
+      <li><b>Eau reçue et stockée par gouvernorat : une approximation.</b> La pluie moyenne de longue période (DGRE) existe pour 23 gouvernorats ; Manouba est absent (<b>données non dispo</b>) et la période exacte n'est pas précisée. La pluie par habitant est un volume de pluie rapporté à la population, pas une ressource utilisable. Les ressources en eau de surface ne sont publiées que par grande région (Nord, Centre, Sud) : <b>données non dispo</b> par gouvernorat, tout comme le taux d'exploitation pour la plupart des gouvernorats.</li>
+      <li><b>Barrages : des capacités, pas des stocks.</b> Le rapport « capacité des barrages ÷ pluie reçue » mesure la capacité de stockage disponible face à la pluie du gouvernorat, pas l'eau stockée. Un barrage peut servir un autre gouvernorat que celui où il se trouve (Sidi Salem, Mellègue). Le remplissage par barrage n'est plus publié sur le site de l'ONAGRI après octobre 2025 : <b>non actualisé</b> ; seul le total national l'est (45 % au 11 novembre 2026).</li>
       <li><b>Quelques années absentes.</b> Sur le graphique source des températures minimales, les barres de 1990, 1994 et 1997 sont absentes ; pour les maximales, celle de 2007. Je ne les remplace pas : <b>données non dispo</b>.</li>
     </ul>
   </section>
@@ -175,12 +180,15 @@
       <p>Droite de régression linéaire (moindres carrés) sur les écarts annuels du réseau de stations, en °C par décennie, sur 1950-2025 puis sur 1990-2025. C'est un calcul descriptif de ma part, pas un chiffre publié par l'INM. Il dépend de la composition du réseau, qui a pu changer sur la période (<b>données non dispo</b> sur ce point).</p></details>
     <details><summary><b>Pluie</b></summary>
       <p>Cumul annuel 2025 de chaque station et normale 1991-2020 de la même station. « Pluie / normale » = cumul ÷ normale, calculé par mes soins à partir des deux valeurs lues. Une station mesure la pluie en un point : elle ne représente pas tout le gouvernorat, surtout en zone de relief.</p></details>
+    <details><summary><b>Pluie moyenne, pluie par habitant et barrages par gouvernorat</b></summary>
+      <p><b>Pluie moyenne :</b> tableau de la DGRE reproduit dans l'étude de l'ONAGRI « Système hydraulique de la Tunisie à l'horizon 2030 » (mm par an et milliards de m³ par an, 23 gouvernorats ; somme des volumes : 31,1 milliards de m³). <b>Pluie par habitant :</b> volume ÷ population 2024 du recensement de l'INS, calculé par mes soins. <b>Barrages :</b> capacités de 34 barrages relevées par l'ONAGRI le 10 octobre 2025 (2 206 Mm³). J'ai rattaché chaque barrage à son gouvernorat avec ses coordonnées et le fond de carte ; le barrage de Hma est rattaché à Nabeul d'après la région « Cap Bon » de la source. Sept barrages (Melah, Harka, Moula, Zarga, Rmil, Rmel, El Brek ; 165 Mm³, soit 7,5 % de la capacité) n'ont pas de coordonnées dans mes données : je ne les rattache à aucun gouvernorat, donc les rapports sont des minimums. <b>Rapport :</b> capacité ÷ volume de pluie, en %.</p></details>
     <details><summary><b>Taux d'exploitation des nappes</b></summary>
       <p>Selon la DGRE, c'est le volume prélevé divisé par les ressources estimées (en Mm³ par an), en %. Nappes phréatiques : ressources de 767 Mm³ dans le rapport 2019 (376 au Nord, 252 au Centre, 139 au Sud) et de 770 Mm³ dans le rapport 2023. Nappes profondes : 1 429 Mm³ (314 au Nord, 331 au Centre, 784 au Sud). Pour 2020, l'indicateur national est de 119 % (914 Mm³ prélevés) pour les phréatiques et de 134 % pour les profondes ; une revue agronomique cite 133 % et un article de presse de 2022 cite 129 % : les chiffres diffèrent selon la source et l'année, je retiens ceux des rapports officiels.</p></details>
   </section>
+  <details><summary>Voir la pluie moyenne, la pluie par habitant et les barrages par gouvernorat en tableau</summary><div style="overflow-x:auto"><table class="t" id="tblw"></table></div></details>
   <details><summary>Voir les données des stations en tableau</summary><div style="overflow-x:auto"><table class="t" id="tbl"></table></div></details>
   <div class="src">
-    <p><b>Sources.</b> Températures, pluie et normales 1991-2020 : INM, <i>Bulletin climatique annuel 2025 – Tunisie</i> (valeurs lues sur les graphiques), recoupé avec le <i>Bilan climatique 2024</i> et le <i>Rapport climatique 2023</i> pour repérer les révisions. Exploitation des nappes : Ministère de l'Environnement, <i>Rapports sur les indicateurs de développement durable</i> 2019 (données DGRE, 2000-2016) et 2023 (données DGRE, 2020). Fond de carte : data4tunisia / iyedg (tunmaps).</p>
+    <p><b>Sources.</b> Températures, pluie et normales 1991-2020 : INM, <i>Bulletin climatique annuel 2025 – Tunisie</i> (valeurs lues sur les graphiques), recoupé avec le <i>Bilan climatique 2024</i> et le <i>Rapport climatique 2023</i> pour repérer les révisions. Exploitation des nappes : Ministère de l'Environnement, <i>Rapports sur les indicateurs de développement durable</i> 2019 (données DGRE, 2000-2016) et 2023 (données DGRE, 2020). Pluie moyenne de longue période par gouvernorat : DGRE, dans ONAGRI, <i>Système hydraulique de la Tunisie à l'horizon 2030</i>. Population 2024 : INS, recensement. Capacités des barrages : ONAGRI, situation du 10 octobre 2025 ; remplissage national : presse (11 novembre 2026). Fond de carte : data4tunisia / iyedg (tunmaps).</p>
   </div>
 </div>
 <div id="tip" role="status"></div>
@@ -211,6 +219,55 @@ const MODES={
  pp:{title:'Pluie 2025 par rapport à la normale 1991-2020 (%)',val:pp,breaks:[70,90,110,130],colors:DIV,labels:['< 70 (déficit marqué)','70 – 90','90 – 110 (proche)','110 – 130','≥ 130 (excédent)'],fmt:v=>f1(v,0)+' %',
   date:'<b>2025 : 95,3 % de la normale en moyenne</b> (cumul des 26 stations), avec de forts contrastes : excédents dans le Nord-Ouest et le Centre, déficits dans le Sud-Est. Rapport calculé par mes soins (pluie ÷ normale de la station).'}
 };
+
+const HINT0=document.getElementById('maphint').innerHTML;
+const RAIN={"Bizerte":[620,2.227],"Béja":[571,2.111],"Ariana":[455,0.666],"Nabeul":[488,1.358],"Jendouba":[769,2.4],"Tunis":[455,0.15],"Ben Arous":[455,0.301],"Zaghouan":[406,1.175],"Siliana":[490,2.249],"Le Kef":[420,2.054],"Sousse":[343,0.9],"Kairouan":[314,2.088],"Monastir":[375,0.373],"Kasserine":[325,2.652],"Mahdia":[302,0.849],"Sidi Bouzid":[235,1.732],"Sfax":[223,1.528],"Gafsa":[160,1.188],"Tozeur":[95,0.592],"Gabès":[180,1.343],"Kébili":[84,1.857],"Médenine":[205,0.659],"Tataouine":[119,0.668]}, POP={"Manouba":418354,"Béja":311417,"Ben Arous":722828,"Gabès":410847,"Gafsa":388776,"Jendouba":404352,"Kairouan":600803,"Kasserine":492741,"Kébili":183201,"Le Kef":237686,"Médenine":537255,"Mahdia":449985,"Tataouine":162654,"Tozeur":120036,"Zaghouan":201065,"Monastir":599769,"Sidi Bouzid":489991,"Siliana":216242,"Sousse":762281,"Ariana":668552,"Bizerte":607388,"Nabeul":863172,"Tunis":1075306,"Sfax":1047468}, DAMS=[["Sidi Salem","Béja",581.339],["Sidi El Barrak","Béja",286.379],["Bou Heurtma","Jendouba",145.06],["Sejnane","Bizerte",132.573],["Joumine","Bizerte",119.242],["Kasseb","Jendouba",77.051],["Kebir","Jendouba",64.401],["Barbara","Jendouba",60.55],["Ben Metir","Jendouba",60.382],["Mellègue","Le Kef",51.174],["Tine","Manouba",33.875],["Ziatine","Bizerte",33.327],["Siliana","Siliana",31.012],["Sarrat","Le Kef",21.014],["Gamgoum","Bizerte",18.301],["Ghezala","Bizerte",9.932],["Lakhmess","Siliana",5.68],["Sidi Saad","Kairouan",133.231],["Nebhana","Kairouan",65.429],["Bir M'Cherga","Zaghouan",41.642],["Sficifa","Kasserine",7.696],["Lebna","Nabeul",25.383],["Hma","Nabeul",12.879],["Abid","Nabeul",9.598],["Masri","Nabeul",5.065],["Bezirk","Nabeul",4.932],["Chiba","Nabeul",3.808]], UNL=[["Melah",41.237],["Harka",30.33],["Moula",26.334],["Zarga",24.26],["Rmil",1.997],["Rmel",23.805],["El Brek",17.0]];
+const W={};
+D.gov.forEach(g=>{const r=RAIN[g.name],ds=DAMS.filter(d=>d[1]===g.name),cap=ds.reduce((a,d)=>a+d[2],0);
+  W[g.name]={mm:r?r[0]:null,gm3:r?r[1]:null,pop:POP[g.name],cap,ds,
+    hab:r?r[1]*1e9/POP[g.name]:null,rap:r?cap/(r[1]*1000)*100:null}});
+const NOD='<b>données non dispo</b>';
+Object.assign(MODES,{
+ lt:{gov:true,title:'Pluie moyenne annuelle de longue période (mm)',val:g=>W[g.name].mm,breaks:[100,200,300,450,600],colors:SEQ_B,labels:['< 100','100 – 200','200 – 300','300 – 450','450 – 600','≥ 600'],fmt:v=>fmt(Math.round(v))+' mm',
+  hint:'Survole (ou touche) un gouvernorat. Valeur du gouvernorat entier, d\'après la DGRE. Gris clair : absent du tableau source (données non dispo).',
+  date:'<b>Pluie moyenne de longue période par gouvernorat (DGRE).</b> Ce n\'est pas une moyenne sur 20 ans : la source parle de « depuis 1970 » et d\'une série 1965-2004 selon les passages, sans préciser la période exacte. Manouba est absent du tableau : '+NOD+'.'},
+ hab:{gov:true,title:'Pluie reçue par habitant (m³ par habitant et par an)',val:g=>W[g.name].hab,breaks:[1000,2000,4000,6000,10000],colors:SEQ_B,labels:['< 1 000','1 000 – 2 000','2 000 – 4 000','4 000 – 6 000','6 000 – 10 000','≥ 10 000'],fmt:v=>fmt(Math.round(v/10)*10)+' m³',
+  hint:'Survole (ou touche) un gouvernorat. Approximation : de la pluie rapportée à la population, pas de l\'eau disponible.',
+  date:'<b>Volume de pluie moyen ÷ population 2024 (INS).</b> Approximation calculée par mes soins : c\'est de la pluie tombée, pas de la ressource utilisable. L\'évaporation, le ruissellement vers la mer et les transferts entre gouvernorats ne sont pas déduits, et un gouvernorat très vaste et très sec (Kébili) paraît « riche » par habitant.'},
+ cap:{gov:true,zero:true,title:'Capacité des barrages ÷ pluie moyenne reçue (%)',val:g=>W[g.name].rap,breaks:[5,15,25,50],colors:SEQ_B.slice(1),labels:['< 5 %','5 – 15 %','15 – 25 %','25 – 50 %','≥ 50 %'],fmt:v=>f1(v,1)+' %',
+  hint:'Survole (ou touche) un gouvernorat. Gris foncé : aucun grand barrage localisé dans le gouvernorat. Gris clair : données non dispo.',
+  date:'<b>Capacité de stockage des barrages du gouvernorat ÷ volume de pluie moyen reçu par le gouvernorat.</b> Capacités : ONAGRI, relevé du 10 octobre 2025 (dernier bulletin par barrage consulté). Ce n\'est <b>pas</b> le remplissage actuel (<b>non actualisé</b> par barrage) : seul le total national est publié (45 % au 11 novembre 2026). Sept barrages ne sont pas localisés dans mes données (165 Mm³) : le rapport est un minimum.'}
+});
+const WROWS=[['mm','Pluie moyenne',w=>w.mm==null?NOD:fmt(w.mm)+' mm/an'],
+ ['vol','Volume reçu',w=>w.gm3==null?NOD:fmt(Math.round(w.gm3*1000))+' Mm³/an'],
+ ['pop','Population 2024',w=>fmt(w.pop)],
+ ['hab','Pluie / habitant',w=>w.hab==null?NOD:fmt(Math.round(w.hab/10)*10)+' m³/an'],
+ ['capv','Capacité barrages',w=>w.ds.length?f1(w.cap,1)+' Mm³':'aucun grand barrage localisé'],
+ ['rap','Barrages / pluie',w=>w.rap==null?NOD:(w.ds.length?f1(w.rap,1)+' %':'0 %')]];
+const WKEY={lt:'mm',hab:'hab',cap:'rap'};
+function tipGov(g){
+  const w=W[g.name];
+  let h=`<h3>Gouvernorat de ${g.name}</h3><table>`+WROWS.map(r=>{const v=r[2](w);return `<tr><td>${r[1]}</td><td>${r[0]===WKEY[mode]?'<b>'+v+'</b>':v}</td></tr>`}).join('')+'</table>';
+  if(w.ds.length) h+=`<div class="n" style="border-top:1px solid #E4E7E9;padding-top:5px;margin-top:6px">Barrages : ${w.ds.map(d=>d[0]+' ('+f1(d[2],1)+')').join(', ')} (Mm³)</div>`;
+  if(g.name==='Manouba') h+=`<div class="n">Pluie moyenne absente du tableau DGRE : rapports et pluie par habitant en données non dispo.</div>`;
+  return h;
+}
+function paintGov(){
+  const M=MODES[mode];
+  D.gov.forEach(g=>{const v=M.val(g);
+    if(v==null){g._el.setAttribute('fill','#E6E1D6');g._el.classList.add('nost')}
+    else if(M.zero&&!W[g.name].ds.length){g._el.setAttribute('fill','#6A7077');g._el.classList.remove('nost')}
+    else{g._el.setAttribute('fill',M.colors[cls(M,v)]);g._el.classList.remove('nost')}});
+  document.getElementById('legtitle').textContent=M.title;
+  document.getElementById('legend').innerHTML=M.colors.map((c,i)=>`<span><i style="background:${c}"></i>${M.labels[i]}</span>`).join('')+(M.zero?'<span><i style="background:#6A7077"></i>aucun grand barrage localisé</span>':'')+'<span><i style="background:#E6E1D6"></i>données non dispo</span>';
+  document.getElementById('datebox').innerHTML=M.date;
+  Object.keys(MODES).forEach(k=>document.getElementById('m-'+k).setAttribute('aria-pressed',k===mode));
+  const items=D.gov.map(g=>({n:g.name,v:M.val(g)})).filter(i=>i.v!=null).sort((a,b)=>b.v-a.v);
+  const mx=Math.max(...items.map(i=>i.v));
+  document.getElementById('rank').innerHTML=`<div class="legtitle" style="margin:0 0 4px">Classement (${items.length} gouvernorats)</div>`+items.map(i=>{const c=M.colors[cls(M,i.v)];
+    return `<div style="display:grid;grid-template-columns:104px 1fr 78px;gap:6px;align-items:center;font-size:12px;margin:1px 0"><span>${i.n}</span><span style="background:#3E4347;border-radius:3px;height:9px"><i style="display:block;height:100%;width:${Math.max(2,i.v/mx*100)}%;background:${c};border-radius:3px;border:1px solid rgba(0,0,0,.12)"></i></span><span style="text-align:right;color:var(--muted)">${M.fmt(i.v)}</span></div>`}).join('')+`<div class="note" style="margin-top:4px">${M.zero?'Les gouvernorats sans grand barrage localisé (0 %) sont listés en bas.':'Manouba : '+NOD+' (absent du tableau DGRE).'}</div>`;
+}
+
 let mode='tm';
 const cls=(M,v)=>{let i=0;while(i<M.breaks.length&&v>=M.breaks[i])i++;return i};
 D.gov.forEach(g=>{
@@ -225,6 +282,7 @@ function move(e){const w=tip.offsetWidth,h=tip.offsetHeight;let x=e.clientX+16,y
 const row=(l,v)=>`<tr><td>${l}</td><td>${v}</td></tr>`;
 function stBlock(s){return `<div class="n" style="border-top:1px solid #E4E7E9;padding-top:5px;margin-top:6px"><b style="color:#2A2D30">Station ${s.name}</b><br>Température moyenne ${f1(s.tm)} °C (normale ${f1(s.tmn)} ; ${sg(s.tm-s.tmn)}) · minimale ${f1(s.tn)} · maximale ${f1(s.tx)}<br>Pluie ${fmt(Math.round(s.pr))} mm (normale ${fmt(Math.round(s.prn))} ; ${f1(pp(s),0)} %)</div>`}
 function tipHTML(g){
+  if(MODES[mode].gov) return tipGov(g);
   const M=MODES[mode], sts=D.st.filter(s=>s.gov===g.name);
   if(!sts.length) return `<h3>Gouvernorat de ${g.name}</h3><div class="n">Pas de station propre dans le réseau de 26 stations de l'INM : <b>données non dispo</b>.</div>`;
   const c=g._s;
@@ -233,7 +291,8 @@ function tipHTML(g){
   if(sts.length>1) h+=`<div class="n">Deux stations : la couleur de la carte est celle du chef-lieu (${c.name}).</div>`;
   return h;
 }
-function paint(){
+function paint(){document.getElementById('maphint').innerHTML=MODES[mode].gov?MODES[mode].hint:HINT0;if(MODES[mode].gov){paintGov();return}paintSt()}
+function paintSt(){
   const M=MODES[mode];
   D.gov.forEach(g=>{if(g._s){g._el.setAttribute('fill',M.colors[cls(M,M.val(g._s))]);g._el.classList.remove('nost')}else{g._el.setAttribute('fill','#E6E1D6');g._el.classList.add('nost')}});
   document.getElementById('legtitle').textContent=M.title;
@@ -246,6 +305,11 @@ function paint(){
     return `<div style="display:grid;grid-template-columns:104px 1fr 78px;gap:6px;align-items:center;font-size:12px;margin:1px 0"><span>${i.n}</span><span style="background:#3E4347;border-radius:3px;height:9px"><i style="display:block;height:100%;width:${Math.max(2,i.v/mx*100)}%;background:${c};border-radius:3px;border:1px solid rgba(0,0,0,.12)"></i></span><span style="text-align:right;color:var(--muted)">${M.fmt(i.v)}</span></div>`}).join('')+`<div class="note" style="margin-top:4px">* gouvernorat avec deux stations : valeur du chef-lieu.</div>`;
 }
 Object.keys(MODES).forEach(k=>document.getElementById('m-'+k).onclick=()=>{mode=k;tip.style.opacity=0;paint()});
+
+(function(){const t=document.getElementById('tblw');
+ t.innerHTML='<tr><th>Gouvernorat</th><th>Pluie moyenne (mm/an)</th><th>Volume reçu (Mm³/an)</th><th>Population 2024</th><th>Pluie / habitant (m³/an)</th><th>Capacité des barrages (Mm³)</th><th>Barrages / pluie (%)</th></tr>'+
+ D.gov.map(g=>g.name).sort((a,b)=>a.localeCompare(b,'fr')).map(n=>{const w=W[n];return `<tr><td>${n}</td><td>${w.mm==null?'données non dispo':fmt(w.mm)}</td><td>${w.gm3==null?'données non dispo':fmt(Math.round(w.gm3*1000))}</td><td>${fmt(w.pop)}</td><td>${w.hab==null?'données non dispo':fmt(Math.round(w.hab/10)*10)}</td><td>${w.ds.length?f1(w.cap,1):'0 (aucun grand barrage localisé)'}</td><td>${w.rap==null?'données non dispo':f1(w.rap,1)}</td></tr>`}).join('')})();
+
 // ---- repères
 const byT=[...D.st].sort((a,b)=>b.tm-a.tm), byA=[...D.st].sort((a,b)=>(b.tm-b.tmn)-(a.tm-a.tmn)), byP=[...D.st].sort((a,b)=>pp(b)-pp(a)), byM=[...D.st].sort((a,b)=>b.pr-a.pr);
 document.getElementById('facts').innerHTML=[
